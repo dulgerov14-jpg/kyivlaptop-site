@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/p/:id", "destination": "/api/share?id=:id" }
+  ],
+  "functions": {
+    "api/share.js": { "includeFiles": "products.js" }
+  }
+}
